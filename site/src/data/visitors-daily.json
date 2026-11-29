@@ -11164,12 +11164,19 @@
     }
   },
   "2026-11-28": {
-    "final": false,
+    "final": true,
     "counts": {
+      "Singapore": 1,
       "China": 14,
       "Hong Kong": 1,
       "United States of America": 1,
-      "South Korea": 12
+      "South Korea": 13
+    }
+  },
+  "2026-11-29": {
+    "final": false,
+    "counts": {
+      "China": 1
     }
   }
 }
