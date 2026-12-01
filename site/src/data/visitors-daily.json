@@ -11196,8 +11196,11 @@
   "2026-12-01": {
     "final": false,
     "counts": {
-      "China": 1,
-      "United States of America": 1
+      "Ireland": 5,
+      "Singapore": 1,
+      "China": 7,
+      "Hong Kong": 2,
+      "United States of America": 6
     }
   }
 }
