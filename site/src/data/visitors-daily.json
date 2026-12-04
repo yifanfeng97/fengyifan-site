@@ -11204,15 +11204,28 @@
     }
   },
   "2026-12-02": {
-    "final": false,
+    "final": true,
     "counts": {
       "United Arab Emirates": 1,
       "Japan": 1,
       "Nigeria": 1,
       "Singapore": 6,
-      "China": 3,
+      "China": 4,
       "Canada": 1,
       "United States of America": 5
+    }
+  },
+  "2026-12-03": {
+    "final": true,
+    "counts": {
+      "China": 8,
+      "United States of America": 1
+    }
+  },
+  "2026-12-04": {
+    "final": false,
+    "counts": {
+      "China": 1
     }
   }
 }
