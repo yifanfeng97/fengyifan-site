@@ -11225,7 +11225,9 @@
   "2026-12-04": {
     "final": false,
     "counts": {
-      "China": 1
+      "Singapore": 1,
+      "China": 9,
+      "United States of America": 2
     }
   }
 }
