@@ -11243,7 +11243,9 @@
     "final": false,
     "counts": {
       "Australia": 3,
-      "Singapore": 1
+      "Singapore": 1,
+      "China": 2,
+      "Hong Kong": 2
     }
   }
 }
