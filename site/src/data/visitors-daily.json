@@ -11240,12 +11240,22 @@
     }
   },
   "2026-12-06": {
-    "final": false,
+    "final": true,
     "counts": {
       "Australia": 3,
       "Singapore": 1,
       "China": 2,
       "Hong Kong": 2
+    }
+  },
+  "2026-12-07": {
+    "final": false,
+    "counts": {
+      "Vietnam": 4,
+      "Japan": 2,
+      "Singapore": 1,
+      "China": 5,
+      "United States of America": 2
     }
   }
 }
