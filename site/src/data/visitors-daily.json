@@ -11249,13 +11249,18 @@
     }
   },
   "2026-12-07": {
-    "final": false,
+    "final": true,
     "counts": {
       "Vietnam": 4,
-      "Japan": 2,
+      "Japan": 3,
       "Singapore": 1,
-      "China": 5,
-      "United States of America": 2
+      "China": 9,
+      "Ukraine": 2,
+      "United States of America": 4
     }
+  },
+  "2026-12-08": {
+    "final": false,
+    "counts": {}
   }
 }
