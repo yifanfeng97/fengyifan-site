@@ -11261,6 +11261,19 @@
   },
   "2026-12-08": {
     "final": false,
-    "counts": {}
+    "counts": {
+      "Vietnam": 2,
+      "Japan": 7,
+      "Nigeria": 1,
+      "Chile": 1,
+      "Singapore": 5,
+      "China": 17,
+      "Indonesia": 1,
+      "Netherlands": 1,
+      "United Kingdom": 1,
+      "Mexico": 1,
+      "Spain": 1,
+      "South Korea": 1
+    }
   }
 }
