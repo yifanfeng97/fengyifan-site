@@ -11298,11 +11298,20 @@
     }
   },
   "2026-12-11": {
-    "final": false,
+    "final": true,
     "counts": {
       "Singapore": 4,
-      "China": 2,
-      "Canada": 1
+      "China": 5,
+      "Canada": 1,
+      "United States of America": 9,
+      "Taiwan": 1
+    }
+  },
+  "2026-12-12": {
+    "final": false,
+    "counts": {
+      "Japan": 1,
+      "China": 1
     }
   }
 }
