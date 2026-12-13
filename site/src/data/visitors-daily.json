@@ -11308,13 +11308,22 @@
     }
   },
   "2026-12-12": {
-    "final": false,
+    "final": true,
     "counts": {
       "Japan": 4,
       "China": 8,
       "Hong Kong": 1,
-      "United States of America": 6,
+      "United States of America": 8,
       "Taiwan": 3
+    }
+  },
+  "2026-12-13": {
+    "final": false,
+    "counts": {
+      "Japan": 1,
+      "China": 6,
+      "United States of America": 3,
+      "United Kingdom": 5
     }
   }
 }
