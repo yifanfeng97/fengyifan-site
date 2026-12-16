@@ -11335,12 +11335,21 @@
     }
   },
   "2026-12-15": {
-    "final": false,
+    "final": true,
     "counts": {
       "Japan": 1,
-      "Singapore": 3,
+      "Singapore": 4,
       "China": 1,
       "United States of America": 2
+    }
+  },
+  "2026-12-16": {
+    "final": false,
+    "counts": {
+      "Japan": 8,
+      "China": 1,
+      "Canada": 1,
+      "United States of America": 4
     }
   }
 }
