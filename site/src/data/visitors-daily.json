@@ -11366,8 +11366,10 @@
   "2026-12-18": {
     "final": false,
     "counts": {
+      "Japan": 3,
+      "China": 5,
       "Hong Kong": 3,
-      "United States of America": 2
+      "United States of America": 7
     }
   }
 }
