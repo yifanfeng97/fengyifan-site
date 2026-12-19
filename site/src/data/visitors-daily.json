@@ -11375,7 +11375,9 @@
   "2026-12-19": {
     "final": false,
     "counts": {
-      "Singapore": 2
+      "Japan": 2,
+      "Singapore": 8,
+      "Hong Kong": 1
     }
   }
 }
